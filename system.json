@@ -1,0 +1,8 @@
+{
+  "system": "customer-support",
+  "role": "core",
+  "related": [
+    "module-customer-support-api",
+    "utility-customer-support-cli"
+  ]
+}
